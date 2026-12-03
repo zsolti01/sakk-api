@@ -1,0 +1,58 @@
+/* A navigációs sáv alapbeállításai */
+.navbar {
+  background-color: #1e293b; /* Sötét palaszürke háttér */
+  padding: 0 2rem;
+  height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: center; /* Középre igazítja a menüt (használj 'flex-end'-et a jobb oldalhoz) */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* A lista alaphelyzetbe állítása és elrendezése */
+.navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 2rem; /* Távolság a menüpontok között */
+}
+
+/* Általános linkek stílusa */
+.navbar li a {
+  text-decoration: none;
+  color: #cbd5e1; /* Világosszürke szöveg */
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  transition: all 0.25s ease;
+  position: relative;
+}
+
+/* Hover (rámutatás) effekt a sima linkeken */
+.navbar li a:hover {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+/* Reszponzivitás mobil nézethez */
+@media (max-width: 600px) {
+  .navbar {
+    padding: 0 1rem;
+    height: auto;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+  }
+
+  .navbar ul {
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}

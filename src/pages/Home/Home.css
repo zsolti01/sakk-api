@@ -1,0 +1,23 @@
+.home{
+    text-align: center;
+    padding: 30px;
+}
+
+.home h1{
+    font-weight: 700;
+    font-size: 40px;
+}
+
+.home button{
+    background-color: rgb(178, 104, 77);
+    color: white;
+    border: 0px solid;
+    border-radius: 20px;
+    font-size: 23px;
+    width: 300px;
+    height: 60px;
+}
+
+.home button:hover{
+    background-color: rgb(138, 77, 55);
+}
