@@ -6,7 +6,7 @@ export default function PlayerCard(props) {
             <h5 className="card-title">{props.name}</h5>
             <p className="card-text">Date of birth: {props.birth_date}</p>
             <p className="card-text">World Championships: {props.world_ch_won}</p>
-            <p className="card-text">Profile URL: {props.profile_url}</p>
+            <a href={props.profile_url}>Wikipedia Profile</a>
             <a href="#" className="btn btn-primary">Go somewhere</a>
         </div>
     </div>
