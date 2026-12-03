@@ -1,16 +1,16 @@
 import Navbar from '../../components/Navbar/Navbar'
 import './ChessPlayers.css'
 import PlayerCard from '../../components/PlayerCard/PlayerCard'
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import 'bootstrap/dist/css/bootstrap.min.css'
 
 export default function ChessPlayers() {
 
   const [player, setPlayer] = useState([])
 
-  fetch('https://chess.sulla.hu/chess')
-  .then(resp => resp.json())
-  .then(data => setPlayer(data))
+  useEffect(() => {
+    fetch('https://chess.sulla.hu/chess').then(resp => resp.json()).then(data => setPlayer(data))
+  }, [])
 
   return (
     <div className='players'>
